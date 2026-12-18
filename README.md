@@ -425,3 +425,6 @@ Built with ❤️ by the Trustchain Team | Powered by Stellar Soroban
 
 <!-- handsoff-issue-236 -->
 - #236: Add two-step administrator handover to the delivery contract
+
+<!-- handsoff-issue-237 -->
+- #237: Provide an administrator cancellation path for pending delivery escrow rotations
