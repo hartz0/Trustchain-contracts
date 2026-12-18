@@ -422,3 +422,6 @@ Built with ❤️ by the Trustchain Team | Powered by Stellar Soroban
 
 <!-- handsoff-issue-235 -->
 - #235: Verify escrow ownership and pre-delivery status before reclaiming expired delivery escrows
+
+<!-- handsoff-issue-236 -->
+- #236: Add two-step administrator handover to the delivery contract
