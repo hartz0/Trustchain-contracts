@@ -419,3 +419,6 @@ Built with ❤️ by the Trustchain Team | Powered by Stellar Soroban
 
 <!-- handsoff-issue-234 -->
 - #234: Preserve the original creation timestamp during pending delivery metadata edits
+
+<!-- handsoff-issue-235 -->
+- #235: Verify escrow ownership and pre-delivery status before reclaiming expired delivery escrows
